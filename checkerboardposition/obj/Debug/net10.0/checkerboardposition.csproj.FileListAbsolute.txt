@@ -1,0 +1,11 @@
+C:\Users\kosty\source\repos\checkerboardposition\checkerboardposition\bin\Debug\net10.0\checkerboardposition.deps.json
+C:\Users\kosty\source\repos\checkerboardposition\checkerboardposition\bin\Debug\net10.0\checkerboardposition.dll
+C:\Users\kosty\source\repos\checkerboardposition\checkerboardposition\bin\Debug\net10.0\checkerboardposition.pdb
+C:\Users\kosty\source\repos\checkerboardposition\checkerboardposition\obj\Debug\net10.0\checkerboardposition.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kosty\source\repos\checkerboardposition\checkerboardposition\obj\Debug\net10.0\checkerboardposition.AssemblyInfoInputs.cache
+C:\Users\kosty\source\repos\checkerboardposition\checkerboardposition\obj\Debug\net10.0\checkerboardposition.AssemblyInfo.cs
+C:\Users\kosty\source\repos\checkerboardposition\checkerboardposition\obj\Debug\net10.0\checkerboardposition.csproj.CoreCompileInputs.cache
+C:\Users\kosty\source\repos\checkerboardposition\checkerboardposition\obj\Debug\net10.0\checkerboardposition.dll
+C:\Users\kosty\source\repos\checkerboardposition\checkerboardposition\obj\Debug\net10.0\refint\checkerboardposition.dll
+C:\Users\kosty\source\repos\checkerboardposition\checkerboardposition\obj\Debug\net10.0\checkerboardposition.pdb
+C:\Users\kosty\source\repos\checkerboardposition\checkerboardposition\obj\Debug\net10.0\ref\checkerboardposition.dll

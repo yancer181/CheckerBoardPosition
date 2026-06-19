@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="checkerboardposition/checkerboardposition.csproj" />
+  <Project Path="testsforchekcerboardposition/testsforchekcerboardposition.csproj" />
+</Solution>
